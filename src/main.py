@@ -1,3 +1,5 @@
+## Author: Ivan He & David Hume
+
 import time
 from dijkstra import dijkstra_heap, dijkstra_array
 from gen_large_graph import create_large_graph
@@ -10,7 +12,7 @@ def heap_example(adj, src):
     endTime = time.perf_counter()
     elapsedTime = endTime - startTime
     print("=== Heap example ===")
-    print(f"\tTime taken {elapsedTime} in seconds")
+    print(f"\tTime taken {elapsedTime} in seconds\n")
 
 
 def array_example(adj, src):
@@ -19,7 +21,7 @@ def array_example(adj, src):
     endTime = time.perf_counter()
     elapsedTime = endTime - startTime
     print("=== Array example ===")
-    print(f"\tTime taken {elapsedTime} in seconds")
+    print(f"\tTime taken {elapsedTime} in seconds\n")
 
 
 def bidirectional_example(adj, src, tgt):
@@ -28,7 +30,7 @@ def bidirectional_example(adj, src, tgt):
     endTime = time.perf_counter()
     elapsedTime = endTime - startTime
     print("=== Bidirectional Dijkstra example ===")
-    print(f"\tTime taken {elapsedTime} in seconds")
+    print(f"\tTime taken {elapsedTime} in seconds\n")
 
 
 def monodirectional_example(adj, src, tgt):
@@ -37,7 +39,7 @@ def monodirectional_example(adj, src, tgt):
     endTime = time.perf_counter()
     elapsedTime = endTime - startTime
     print("=== Monodirectional Dijkstra example ===")
-    print(f"\tTime taken {elapsedTime} in seconds")
+    print(f"\tTime taken {elapsedTime} in seconds\n")
 
 
 if __name__ == "__main__":
